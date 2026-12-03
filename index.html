@@ -4,295 +4,547 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dofiri Al-Maduri - Ruang Pendidikan dan Pengembangan. Kursus, pelatihan, workshop, riset, dan literasi teknologi.">
-  <meta name="theme-color" content="#173D2A">
+
   <title>Dofiri Al-Maduri | Ruang Pendidikan & Pengembangan</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Dofiri Al-Maduri adalah ruang pendidikan dan pengembangan melalui kursus, pelatihan, workshop, riset, publikasi, dan literasi teknologi.">
+  <meta name="theme-color" content="#173D2A">
+
+  <link rel="icon" href="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-<header class="header">
+
+<!-- LOADER -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-logo">
+    <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Logo Dofiri Al-Maduri">
+  </div>
+  <div class="loader-line"></div>
+  <p>DOFIRI AL-MADURI</p>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
   <div class="container nav">
-    <a class="brand" href="#home">
-      <span class="brand-mark">D</span>
-      <span>DOFIRI <b>AL-MADURI</b></span>
+
+    <a href="#home" class="brand">
+      <span class="brand-logo-wrap">
+        <img
+          class="brand-logo"
+          src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+          alt="Logo asli Dofiri Al-Maduri">
+      </span>
+      <span class="brand-name">DOFIRI <b>AL-MADURI</b></span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
-    <nav id="navMenu">
-      <a href="#home">Beranda</a>
-      <a href="#tentang">Tentang</a>
-      <a href="#program">Program</a>
-      <a href="#bidang">Bidang Pengembangan</a>
-      <a href="#kontak" class="nav-cta">Hubungi Kami</a>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home" class="nav-link active">Beranda</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#program" class="nav-link">Program</a>
+      <a href="#bidang" class="nav-link">Bidang</a>
+      <a href="#kontak" class="nav-contact">Hubungi Kami <span>↗</span></a>
     </nav>
+
   </div>
 </header>
 
 <main>
-  <section class="hero" id="home">
-    <div class="hero-decoration decoration-one"></div>
-    <div class="hero-decoration decoration-two"></div>
 
-    <div class="container hero-grid">
-      <div class="hero-copy reveal">
-        <span class="eyebrow">RUANG PENDIDIKAN & PENGEMBANGAN</span>
-        <h1>Belajar, Bertumbuh,<br><span>Memberi Dampak.</span></h1>
-        <p>
-          Ruang untuk belajar, mengembangkan kompetensi, memperluas wawasan,
-          dan membangun kontribusi melalui pendidikan, riset, serta teknologi.
-        </p>
-        <div class="hero-actions">
-          <a href="#program" class="btn btn-primary">Jelajahi Program</a>
-          <a href="#tentang" class="btn btn-outline">Kenali Kami</a>
-        </div>
-        <div class="hero-caption">
-          <span class="caption-line"></span>
-          Knowledge · Development · Contribution
-        </div>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow hero-glow-one"></div>
+  <div class="hero-glow hero-glow-two"></div>
+
+  <div class="container hero-container">
+
+    <div class="hero-content reveal">
+      <div class="hero-label">
+        <span class="label-dot"></span>
+        RUANG PENDIDIKAN & PENGEMBANGAN
       </div>
 
-      <div class="hero-art reveal">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="hero-panel">
-          <div class="panel-top">
+      <h1>
+        Learn, Grow
+        <span>& Make an Impact.</span>
+      </h1>
+
+      <p class="hero-description">
+        Ruang untuk belajar, mengembangkan kompetensi, memperluas
+        wawasan, dan membangun kontribusi melalui pendidikan,
+        penelitian, pengembangan profesional, serta teknologi.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#program" class="btn btn-primary">
+          Jelajahi Program <span>↗</span>
+        </a>
+        <a href="#tentang" class="btn btn-outline">
+          Tentang Kami
+        </a>
+      </div>
+
+      <div class="hero-bottom-note">
+        <div class="note-line"></div>
+        <span>Knowledge · Development · Contribution</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="visual-orbit orbit-a"></div>
+      <div class="visual-orbit orbit-b"></div>
+
+      <div class="hero-main-card">
+        <div class="hero-card-top">
+          <div class="mini-brand">
+            <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Logo Dofiri Al-Maduri">
             <span>DOFIRI AL-MADURI</span>
-            <span class="panel-dot"></span>
           </div>
-          <div class="book-illustration">
+          <span class="online-indicator">EDUCATION</span>
+        </div>
+
+        <div class="learning-stage">
+          <div class="learning-glow"></div>
+
+          <div class="book-stack">
             <div class="book book-back"></div>
+            <div class="book book-middle"></div>
             <div class="book book-front">
-              <div class="book-emblem">D</div>
-              <div class="book-title">KNOWLEDGE<br>FOR THE FUTURE</div>
+              <div class="book-emblem">
+                <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Logo Dofiri Al-Maduri">
+              </div>
+              <span>KNOWLEDGE<br>FOR THE FUTURE</span>
             </div>
           </div>
-          <div class="panel-bottom">
-            <strong>RUANG BERTUMBUH</strong>
-            <span>Education & Development</span>
+
+          <div class="learning-orbit-dot"></div>
+        </div>
+
+        <div class="hero-card-bottom">
+          <div>
+            <strong>LEARN WITH PURPOSE</strong>
+            <span>Grow with Knowledge</span>
           </div>
+          <div class="hero-card-arrow">↗</div>
         </div>
-        <div class="floating-note note-top">Learn with Purpose</div>
-        <div class="floating-note note-bottom">Grow with Impact</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="values-strip">
-    <div class="container values-inner">
-      <span>PENDIDIKAN</span>
-      <i></i>
-      <span>PENGEMBANGAN</span>
-      <i></i>
-      <span>PENELITIAN</span>
-      <i></i>
-      <span>TEKNOLOGI</span>
-      <i></i>
-      <span>KONTRIBUSI</span>
-    </div>
-  </section>
-
-  <section class="section about" id="tentang">
-    <div class="container about-grid">
-      <div class="about-visual reveal">
-        <div class="visual-frame">
-          <span class="visual-letter">D</span>
-          <span class="visual-name">DOFIRI AL-MADURI</span>
-          <span class="visual-subtitle">RUANG PENDIDIKAN & PENGEMBANGAN</span>
-        </div>
-        <div class="visual-badge">LEARN<br>DEVELOP<br>CONTRIBUTE</div>
       </div>
 
-      <div class="about-copy reveal">
-        <span class="eyebrow">TENTANG KAMI</span>
-        <h2>Ruang untuk Mengembangkan <span>Potensi dan Pengetahuan.</span></h2>
-        <p>
-          Dofiri Al-Maduri merupakan ruang pendidikan dan pengembangan
-          yang berorientasi pada peningkatan pengetahuan, keterampilan,
-          kapasitas akademik, serta kompetensi profesional.
-        </p>
-        <p>
-          Melalui kursus, pelatihan, workshop, diskusi, dan pengembangan
-          wawasan, kami mendorong proses belajar yang relevan dengan
-          kebutuhan masyarakat dan perkembangan zaman.
-        </p>
-        <a href="#program" class="text-link">Lihat program kami ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section programs" id="program">
-    <div class="container">
-      <div class="section-heading reveal">
-        <span class="eyebrow">PROGRAM KAMI</span>
-        <h2>Belajar dan Berkembang <span>Bersama.</span></h2>
-        <p>Program pengembangan pengetahuan dan keterampilan untuk berbagai kebutuhan.</p>
+      <div class="floating-chip chip-one">
+        <span class="chip-icon">✦</span>
+        <div>
+          <strong>Education</strong>
+          <small>Learn & Develop</small>
+        </div>
       </div>
 
-      <div class="program-grid">
-        <article class="program-card reveal">
-          <div class="program-icon">01</div>
-          <span class="program-label">LEARNING</span>
-          <h3>Kursus & Pelatihan</h3>
-          <p>Program pembelajaran untuk meningkatkan pengetahuan dan keterampilan praktis.</p>
-          <a href="#kontak">Informasi program ↗</a>
-        </article>
-
-        <article class="program-card reveal">
-          <div class="program-icon">02</div>
-          <span class="program-label">COLLABORATION</span>
-          <h3>Workshop & Seminar</h3>
-          <p>Ruang diskusi, berbagi pengalaman, dan pertukaran pengetahuan.</p>
-          <a href="#kontak">Informasi program ↗</a>
-        </article>
-
-        <article class="program-card reveal">
-          <div class="program-icon">03</div>
-          <span class="program-label">ACADEMIC</span>
-          <h3>Riset & Publikasi</h3>
-          <p>Pengembangan literasi penelitian, metodologi, dan publikasi ilmiah.</p>
-          <a href="#kontak">Informasi program ↗</a>
-        </article>
-
-        <article class="program-card reveal">
-          <div class="program-icon">04</div>
-          <span class="program-label">DIGITAL SKILLS</span>
-          <h3>Literasi Teknologi</h3>
-          <p>Mengenal perkembangan AI, keamanan siber, dan transformasi digital.</p>
-          <a href="#kontak">Informasi program ↗</a>
-        </article>
-
-        <article class="program-card reveal">
-          <div class="program-icon">05</div>
-          <span class="program-label">PROFESSIONAL</span>
-          <h3>Pengembangan Profesional</h3>
-          <p>Mendorong peningkatan kapasitas dan kompetensi untuk dunia profesional.</p>
-          <a href="#kontak">Informasi program ↗</a>
-        </article>
-
-        <article class="program-card reveal">
-          <div class="program-icon">06</div>
-          <span class="program-label">EDUCATION</span>
-          <h3>Pendidikan & Akademik</h3>
-          <p>Berbagi wawasan dan sumber belajar untuk mendukung pengembangan akademik.</p>
-          <a href="#kontak">Informasi program ↗</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section fields" id="bidang">
-    <div class="container">
-      <div class="section-heading reveal">
-        <span class="eyebrow">BIDANG PENGEMBANGAN</span>
-        <h2>Pengetahuan untuk <span>Masa Depan.</span></h2>
-        <p>Topik yang menjadi ruang eksplorasi, pembelajaran, dan pengembangan.</p>
-      </div>
-
-      <div class="field-grid">
-        <div class="field-item reveal">
-          <span>01</span>
-          <div><h3>Pendidikan & Pembelajaran</h3><p>Pengembangan pendidikan dan kompetensi belajar.</p></div>
-          <b>↗</b>
-        </div>
-        <div class="field-item reveal">
-          <span>02</span>
-          <div><h3>Ekonomi & Bisnis</h3><p>Ekonomi, kewirausahaan, dan pengembangan usaha.</p></div>
-          <b>↗</b>
-        </div>
-        <div class="field-item reveal">
-          <span>03</span>
-          <div><h3>Riset & Akademik</h3><p>Metodologi, penelitian, dan publikasi ilmiah.</p></div>
-          <b>↗</b>
-        </div>
-        <div class="field-item reveal">
-          <span>04</span>
-          <div><h3>Artificial Intelligence</h3><p>Literasi AI dan pemanfaatan teknologi cerdas.</p></div>
-          <b>↗</b>
-        </div>
-        <div class="field-item reveal">
-          <span>05</span>
-          <div><h3>Cyber Security</h3><p>Kesadaran keamanan digital dan perlindungan informasi.</p></div>
-          <b>↗</b>
-        </div>
-        <div class="field-item reveal">
-          <span>06</span>
-          <div><h3>Pengembangan Masyarakat</h3><p>Kolaborasi, pemberdayaan, dan kontribusi sosial.</p></div>
-          <b>↗</b>
+      <div class="floating-chip chip-two">
+        <span class="chip-icon">⌘</span>
+        <div>
+          <strong>Technology</strong>
+          <small>Future Skills</small>
         </div>
       </div>
     </div>
-  </section>
 
-  <section class="quote-section">
-    <div class="container quote-content reveal">
-      <span class="quote-mark">“</span>
-      <h2>Ilmu bukan sekadar untuk diketahui,<br>tetapi untuk dikembangkan dan dibagikan.</h2>
-      <p>DOFIRI AL-MADURI · RUANG PENDIDIKAN & PENGEMBANGAN</p>
-    </div>
-  </section>
+  </div>
 
-  <section class="contact-section" id="kontak">
-    <div class="container contact-inner reveal">
-      <div>
-        <span class="eyebrow">MARI BERKOLABORASI</span>
-        <h2>Setiap Langkah Belajar<br>Adalah Awal Perubahan.</h2>
-        <p>Hubungi kami untuk informasi program, pelatihan, workshop, dan peluang kolaborasi.</p>
+  <div class="hero-bottom-line"></div>
+</section>
+
+<!-- VALUE STRIP -->
+<section class="value-strip">
+  <div class="container value-strip-inner">
+    <span>PENDIDIKAN</span><i></i>
+    <span>PENGEMBANGAN</span><i></i>
+    <span>PENELITIAN</span><i></i>
+    <span>TEKNOLOGI</span><i></i>
+    <span>KONTRIBUSI</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="tentang">
+  <div class="container about-grid">
+
+    <div class="about-visual reveal">
+      <div class="about-ring ring-one"></div>
+      <div class="about-ring ring-two"></div>
+
+      <div class="about-logo-card">
+        <div class="about-logo-frame">
+          <img
+            src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+            alt="Logo asli Dofiri Al-Maduri">
+        </div>
+        <strong>DOFIRI AL-MADURI</strong>
+        <span>RUANG PENDIDIKAN & PENGEMBANGAN</span>
       </div>
-      <a class="btn btn-light" href="https://wa.me/6289665922111?text=Halo%20Dofiri%20Al-Maduri%2C%20saya%20ingin%20bertanya%20tentang%20program." target="_blank" rel="noopener">
-        Hubungi Kami ↗
-      </a>
+
+      <div class="about-floating">LEARN<br>DEVELOP<br>CONTRIBUTE</div>
     </div>
-  </section>
+
+    <div class="about-content reveal">
+      <span class="section-label">TENTANG KAMI</span>
+      <h2>Ruang untuk Mengembangkan <span>Potensi dan Pengetahuan.</span></h2>
+
+      <p>
+        Dofiri Al-Maduri merupakan ruang pendidikan dan pengembangan
+        yang berorientasi pada peningkatan pengetahuan, keterampilan,
+        kapasitas akademik, serta kompetensi profesional.
+      </p>
+
+      <p>
+        Melalui kursus, pelatihan, workshop, diskusi, riset, dan
+        pengembangan wawasan, kami mendorong proses belajar yang
+        relevan dengan kebutuhan masyarakat dan perkembangan zaman.
+      </p>
+
+      <div class="about-points">
+        <div><span>✓</span> Pembelajaran dan pengembangan kompetensi</div>
+        <div><span>✓</span> Penguatan kapasitas akademik dan profesional</div>
+        <div><span>✓</span> Literasi teknologi dan inovasi</div>
+      </div>
+
+      <a href="#program" class="btn btn-primary">Jelajahi Program <span>↗</span></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section class="section program-section" id="program">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <span class="section-label">PROGRAM KAMI</span>
+      <h2>Belajar dan Berkembang <span>Bersama.</span></h2>
+      <p>Program pembelajaran dan pengembangan untuk memperluas wawasan serta meningkatkan kompetensi.</p>
+    </div>
+
+    <div class="program-grid">
+
+      <article class="program-card reveal">
+        <div class="program-top">
+          <span class="program-number">01</span>
+          <span class="program-icon">◈</span>
+        </div>
+        <span class="program-label">LEARNING</span>
+        <h3>Kursus & Pelatihan</h3>
+        <p>Program pembelajaran untuk meningkatkan pengetahuan, keterampilan, dan kompetensi praktis.</p>
+        <a href="#kontak">Informasi Program <b>↗</b></a>
+      </article>
+
+      <article class="program-card reveal">
+        <div class="program-top">
+          <span class="program-number">02</span>
+          <span class="program-icon">◇</span>
+        </div>
+        <span class="program-label">COLLABORATION</span>
+        <h3>Workshop & Seminar</h3>
+        <p>Ruang diskusi, berbagi pengalaman, dan pertukaran gagasan serta pengetahuan.</p>
+        <a href="#kontak">Informasi Program <b>↗</b></a>
+      </article>
+
+      <article class="program-card reveal">
+        <div class="program-top">
+          <span class="program-number">03</span>
+          <span class="program-icon">⌘</span>
+        </div>
+        <span class="program-label">ACADEMIC</span>
+        <h3>Riset & Publikasi</h3>
+        <p>Pengembangan literasi penelitian, metodologi, penulisan ilmiah, dan publikasi.</p>
+        <a href="#kontak">Informasi Program <b>↗</b></a>
+      </article>
+
+      <article class="program-card reveal">
+        <div class="program-top">
+          <span class="program-number">04</span>
+          <span class="program-icon">✧</span>
+        </div>
+        <span class="program-label">DIGITAL SKILLS</span>
+        <h3>Literasi Teknologi</h3>
+        <p>Mengenal kecerdasan buatan, keamanan siber, dan perkembangan teknologi digital.</p>
+        <a href="#kontak">Informasi Program <b>↗</b></a>
+      </article>
+
+      <article class="program-card reveal">
+        <div class="program-top">
+          <span class="program-number">05</span>
+          <span class="program-icon">◎</span>
+        </div>
+        <span class="program-label">PROFESSIONAL</span>
+        <h3>Pengembangan Profesional</h3>
+        <p>Pengembangan kapasitas, keterampilan, dan kompetensi untuk dunia profesional.</p>
+        <a href="#kontak">Informasi Program <b>↗</b></a>
+      </article>
+
+      <article class="program-card reveal">
+        <div class="program-top">
+          <span class="program-number">06</span>
+          <span class="program-icon">▤</span>
+        </div>
+        <span class="program-label">EDUCATION</span>
+        <h3>Pendidikan & Akademik</h3>
+        <p>Berbagi wawasan dan sumber belajar untuk mendukung pengembangan akademik.</p>
+        <a href="#kontak">Informasi Program <b>↗</b></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- DEVELOPMENT FIELDS -->
+<section class="section field-section" id="bidang">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <span class="section-label">BIDANG PENGEMBANGAN</span>
+      <h2>Pengetahuan untuk <span>Masa Depan.</span></h2>
+      <p>Berbagai bidang yang menjadi ruang eksplorasi, pembelajaran, dan pengembangan.</p>
+    </div>
+
+    <div class="field-grid">
+
+      <div class="field-item reveal">
+        <span class="field-number">01</span>
+        <div>
+          <h3>Pendidikan & Pembelajaran</h3>
+          <p>Pengembangan pendidikan, pembelajaran, dan kompetensi.</p>
+        </div>
+        <b>↗</b>
+      </div>
+
+      <div class="field-item reveal">
+        <span class="field-number">02</span>
+        <div>
+          <h3>Ekonomi & Bisnis</h3>
+          <p>Ekonomi, kewirausahaan, dan pengembangan usaha.</p>
+        </div>
+        <b>↗</b>
+      </div>
+
+      <div class="field-item reveal">
+        <span class="field-number">03</span>
+        <div>
+          <h3>Riset & Akademik</h3>
+          <p>Metodologi penelitian dan publikasi ilmiah.</p>
+        </div>
+        <b>↗</b>
+      </div>
+
+      <div class="field-item reveal">
+        <span class="field-number">04</span>
+        <div>
+          <h3>Artificial Intelligence</h3>
+          <p>Literasi dan pemanfaatan teknologi kecerdasan buatan.</p>
+        </div>
+        <b>↗</b>
+      </div>
+
+      <div class="field-item reveal">
+        <span class="field-number">05</span>
+        <div>
+          <h3>Cyber Security</h3>
+          <p>Kesadaran keamanan digital dan perlindungan informasi.</p>
+        </div>
+        <b>↗</b>
+      </div>
+
+      <div class="field-item reveal">
+        <span class="field-number">06</span>
+        <div>
+          <h3>Pengembangan Masyarakat</h3>
+          <p>Kolaborasi, pemberdayaan, dan kontribusi sosial.</p>
+        </div>
+        <b>↗</b>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-section">
+  <div class="quote-pattern"></div>
+  <div class="container quote-content reveal">
+    <span class="quote-mark">“</span>
+    <h2>Ilmu bukan sekadar untuk diketahui,<br>tetapi untuk dikembangkan dan dibagikan.</h2>
+    <p>DOFIRI AL-MADURI · RUANG PENDIDIKAN & PENGEMBANGAN</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="kontak">
+  <div class="container contact-inner reveal">
+
+    <div class="contact-copy">
+      <span class="contact-label">LET'S CONNECT & COLLABORATE</span>
+      <h2>Setiap Langkah Belajar<br>Adalah Awal Perubahan.</h2>
+      <p>
+        Tertarik mengikuti program, mengadakan pelatihan,
+        workshop, atau menjalin kolaborasi? Mari berdiskusi bersama.
+      </p>
+    </div>
+
+    <a class="contact-button"
+       href="https://wa.me/6289665922111?text=Halo%20Dofiri%20Al-Maduri%2C%20saya%20ingin%20bertanya%20tentang%20program."
+       target="_blank" rel="noopener">
+      <span class="whatsapp-icon">WA</span>
+      <span>
+        <small>Hubungi kami melalui</small>
+        <strong>WhatsApp</strong>
+      </span>
+      <b>↗</b>
+    </a>
+
+  </div>
+</section>
+
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>
-      <a class="brand footer-brand" href="#home">
-        <span class="brand-mark">D</span>
-        <span>DOFIRI <b>AL-MADURI</b></span>
+  <div class="container footer-main">
+
+    <div class="footer-brand-area">
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-logo-wrap">
+          <img
+            class="brand-logo"
+            src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+            alt="Logo Dofiri Al-Maduri">
+        </span>
+        <span class="brand-name">DOFIRI <b>AL-MADURI</b></span>
       </a>
-      <p>Ruang Pendidikan & Pengembangan</p>
+      <p>Ruang Pendidikan & Pengembangan.</p>
     </div>
-    <div class="footer-right">
-      <p>Bagian dari <a href="https://www.dhodo.co.id" target="_blank" rel="noopener">PT. Dhodo Web Developer</a></p>
-      <p>© <span id="year"></span> Dofiri Al-Maduri. All Rights Reserved.</p>
+
+    <div class="footer-links">
+      <h4>NAVIGASI</h4>
+      <a href="#home">Beranda</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#program">Program</a>
+      <a href="#bidang">Bidang Pengembangan</a>
     </div>
+
+    <div class="footer-links">
+      <h4>HUBUNGI KAMI</h4>
+      <a href="https://wa.me/6289665922111" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.dhodo.co.id" target="_blank" rel="noopener">Perusahaan Induk</a>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> Dofiri Al-Maduri. All Rights Reserved.</p>
+    <p>Part of <a href="https://www.dhodo.co.id" target="_blank" rel="noopener">PT. Dhodo Web Developer</a></p>
   </div>
 </footer>
 
-<a class="floating-wa" href="https://wa.me/6289665922111" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <span>WA</span>
+<!-- FLOATING WHATSAPP -->
+<a class="floating-wa"
+   href="https://wa.me/6289665922111"
+   target="_blank"
+   rel="noopener"
+   aria-label="Hubungi Dofiri Al-Maduri melalui WhatsApp">
+  <span class="wa-radar"></span>
+  <span class="wa-radar radar-two"></span>
+  <span class="wa-symbol">WA</span>
 </a>
 
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
 <script>
+  // PAGE LOADER
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      document.getElementById("pageLoader").classList.add("loaded");
+    }, 450);
+  });
+
+  // MOBILE MENU
   const menuToggle = document.getElementById("menuToggle");
   const navMenu = document.getElementById("navMenu");
 
   menuToggle.addEventListener("click", () => {
-    navMenu.classList.toggle("active");
+    const isOpen = navMenu.classList.toggle("active");
+    menuToggle.classList.toggle("open", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
-  document.querySelectorAll("#navMenu a").forEach(link => {
-    link.addEventListener("click", () => navMenu.classList.remove("active"));
+  document.querySelectorAll(".nav-link, .nav-contact").forEach(link => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("active");
+      menuToggle.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  // HEADER SCROLL
+  const header = document.getElementById("header");
 
-  const observer = new IntersectionObserver(entries => {
+  window.addEventListener("scroll", () => {
+    header.classList.toggle("scrolled", window.scrollY > 30);
+  });
+
+  // SCROLL REVEAL
+  const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add("show");
-        observer.unobserve(entry.target);
+        revealObserver.unobserve(entry.target);
       }
     });
   }, { threshold: 0.12 });
 
-  document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  document.querySelectorAll(".reveal").forEach(element => {
+    revealObserver.observe(element);
+  });
+
+  // ACTIVE NAVIGATION
+  const sections = document.querySelectorAll("main section[id]");
+  const navLinks = document.querySelectorAll(".nav-link");
+
+  window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+      if (window.scrollY >= section.offsetTop - 150) {
+        current = section.getAttribute("id");
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.toggle(
+        "active",
+        link.getAttribute("href") === "#" + current
+      );
+    });
+  });
+
+  // BACK TO TOP
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("visible", window.scrollY > 450);
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  // FOOTER YEAR
+  document.getElementById("year").textContent = new Date().getFullYear();
 </script>
+
 </body>
 </html>
